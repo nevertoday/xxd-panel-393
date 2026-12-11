@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 393"
+  short_description: "景深时屏：让照片主体横向铺开，压住白底上的巨型浅色时间数字"
+  default_prompt: "Use $xxd-panel-393 to turn my photo into Depth-Layer Lock Screen artwork."

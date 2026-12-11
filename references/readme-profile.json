@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 393｜Depth-Layer Lock Screen: keeps the original photograph in the upper half, then cuts out its main subject and spreads it horizontally across a high-key white lower half. Soft studio-like light and a gentle contact shadow set the subject in front of oversized, pale neutral hour-and-minute numerals, which sit centrally behind it; a small clock dial and month calendar form a narrow strip at left, with a weekday and date caption above and clear space at the foot. Colours stay soft and low in saturation, drawn from the photo, and the layout feels quiet and unhurried. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-393 or asks for an overlapping giant-time lock-screen poster from a photo.",
+  "short_description": "景深时屏：让照片主体横向铺开，压住白底上的巨型浅色时间数字",
+  "zh-CN": {
+    "name": "景深时屏",
+    "tagline": "把照片主体横向铺开，让它压住白底上的巨型浅色时间数字。",
+    "look": "上半保留原照片的真实摄影风貌，下半换成高调纯白背景，照片中的核心主体被抠出后横向舒展摆放。柔和色调取自照片，棚拍般的软光和轻柔接触影让主体压在居中的巨型浅中性色时间数字前方，形成前后穿插。左侧窄栏配小表盘和月历网格，数字上方有一行居中的星期日期小字，底部留出干净空白，整体安静、慵懒。",
+    "traits": [
+      "上下双联照片与设计",
+      "白底巨型浅色时间数字",
+      "主体遮挡数字下部",
+      "左侧表盘与月历",
+      "柔和低纯度色调"
+    ],
+    "good": [
+      "轮廓清楚、适合横向展开的主体：一只狗、一只猫、一只可颂",
+      "色彩柔和且主体明确的日常静物：花瓶、玻璃杯、书本",
+      "光线安静的环境与自然景色：窗边房间、海岸日出"
+    ],
+    "poor": [
+      "主体太多或彼此遮挡，难以作为一个清晰前景的照片",
+      "需要保留复杂背景细节或在下半继续呈现完整场景的需求",
+      "不适合柔和浅色数字和纯白背景的高饱和、强烈视觉主题"
+    ]
+  },
+  "en": {
+    "name": "Depth-Layer Lock Screen",
+    "tagline": "Sets the cut-out subject of your photo across pale oversized time numerals on white.",
+    "look": "The upper half keeps the photograph, while the lower half becomes a high-key white layout. Its main subject is cut out and spread horizontally in front of oversized, pale neutral time numerals, with soft studio-like light and a gentle contact shadow creating depth. A small clock dial and month calendar sit in a narrow strip at left, with a centred weekday and date caption above the numerals and clear space along the foot; the colours stay soft and quiet, drawn from the photo.",
+    "traits": [
+      "Top-and-bottom photo layout",
+      "Oversized pale time numerals",
+      "Subject overlaps the numerals",
+      "Clock and month calendar",
+      "Soft low-chroma colour"
+    ],
+    "good": [
+      "A clear subject that reads well when spread horizontally: a dog, a cat, a croissant",
+      "Soft-coloured everyday still lifes: a vase, a drinking glass, an open book",
+      "Quiet light and uncluttered settings: a sunlit room, a calm coastline"
+    ],
+    "poor": [
+      "Photos with many competing subjects or heavy overlap that obscures the main cut-out",
+      "Requests to preserve a detailed background or carry the whole scene into the lower half",
+      "Highly saturated or forceful themes that clash with a white field and pale numerals"
+    ]
+  },
+  "ja": {
+    "name": "奥行き時計画面",
+    "tagline": "写真の主体を横に広げ、白地の大きな淡色時刻に重ねます。",
+    "look": "上半分には元の写真の自然な写りを残し、下半分は明るい純白のレイアウトにします。写真の中心となる主体を切り抜いて横に広げ、中央の大きな淡い無彩色の時刻表示の前に置き、柔らかな光と接地影で前後の奥行きを出します。左の細い欄には小さな時計と月間カレンダーを配し、時刻の上に曜日と日付の小さな一行、下端にはすっきりした余白を残します。色は写真から取り入れた淡く落ち着いた調子です。",
+    "traits": [
+      "上下に分かれた写真とデザイン",
+      "白地の大きな淡色時刻",
+      "時刻に重なる主体",
+      "左側の時計と月間カレンダー",
+      "柔らかく低彩度の色"
+    ],
+    "good": [
+      "横に広げても形が伝わる主体：犬、猫、クロワッサン",
+      "柔らかな色合いの日用品：花瓶、グラス、本",
+      "静かな光の環境や自然：日差しのある部屋、穏やかな海岸"
+    ],
+    "poor": [
+      "主体が多く、切り抜く対象が見分けにくい写真",
+      "背景の細部や場面全体を下半分にも残したい場合",
+      "白地と淡い時刻表示に合わない鮮やかで強い色調の題材"
+    ]
+  },
+  "ko": {
+    "name": "깊이 시계 화면",
+    "tagline": "사진 속 주체를 가로로 펼쳐 흰 바탕의 큰 연한 시각 숫자 위에 겹칩니다.",
+    "look": "위쪽에는 원래 사진의 사실적인 모습을 남기고, 아래쪽은 밝은 순백 레이아웃으로 바꿉니다. 사진의 핵심 주체를 오려 가로로 펼친 뒤 중앙의 크고 옅은 무채색 시각 숫자 앞에 놓으며, 부드러운 조명과 은은한 접촉 그림자로 앞뒤 깊이를 만듭니다. 왼쪽의 좁은 칸에는 작은 시계판과 월간 달력을 두고, 숫자 위에는 요일과 날짜를 작게 가운데 배치하며 아래쪽은 깨끗하게 비웁니다. 색은 사진에서 가져온 부드럽고 차분한 톤입니다.",
+    "traits": [
+      "위아래로 나뉜 사진과 디자인",
+      "흰 바탕의 큰 연한 시각 숫자",
+      "숫자 앞에 겹친 주체",
+      "왼쪽 시계판과 월간 달력",
+      "부드럽고 낮은 채도의 색"
+    ],
+    "good": [
+      "가로로 펼쳐도 형태가 분명한 주체: 개, 고양이, 크루아상",
+      "부드러운 색의 일상 정물: 꽃병, 유리잔, 책",
+      "차분한 빛이 있는 장소와 자연: 햇살 드는 방, 고요한 해안"
+    ],
+    "poor": [
+      "주체가 너무 많거나 서로 가려져 핵심 대상을 오리기 어려운 사진",
+      "배경의 세부나 장면 전체를 아래쪽에도 보존하려는 경우",
+      "흰 바탕과 연한 숫자에 어울리지 않는 강한 채도와 대비의 주제"
+    ]
+  },
+  "ar": {
+    "name": "شاشة الساعة المجسمة",
+    "tagline": "يمدّ العنصر في الصورة أفقياً ويضعه أمام أرقام وقت كبيرة باهتة على خلفية بيضاء.",
+    "look": "يحتفظ النصف العلوي بمظهر الصورة الفوتوغرافي، بينما يتحول النصف السفلي إلى تصميم أبيض ناصع. يُقتطع العنصر الأساسي من الصورة ويُمدّ أفقياً أمام أرقام كبيرة باهتة ومحايدة للساعة، مع إضاءة ناعمة وظل تماس خفيف يبرزان التداخل بين الأمام والخلف. يوضع قرص ساعة صغير وتقويم شهري في شريط ضيق على اليسار، وفوق الأرقام سطر صغير يتوسطه اليوم والتاريخ، مع مساحة نظيفة عند الأسفل. تبقى الألوان هادئة وخفيفة ومأخوذة من الصورة.",
+    "traits": [
+      "صورة وتصميم في قسمين",
+      "أرقام وقت كبيرة باهتة على الأبيض",
+      "العنصر أمام الأرقام",
+      "ساعة وتقويم شهري على اليسار",
+      "ألوان هادئة منخفضة التشبع"
+    ],
+    "good": [
+      "عنصر واضح ينجح عند مده أفقياً: كلب، قطة، كرواسون",
+      "أشياء يومية بألوان هادئة: مزهرية، كأس، كتاب",
+      "أماكن وطبيعة بإضاءة ساكنة: غرفة مشمسة، ساحل هادئ"
+    ],
+    "poor": [
+      "صور بعناصر كثيرة متنافسة أو متداخلة تحجب العنصر المراد اقتطاعه",
+      "طلب الإبقاء على تفاصيل الخلفية أو نقل المشهد كاملاً إلى القسم السفلي",
+      "موضوعات شديدة التشبع أو التباين لا تلائم الخلفية البيضاء والأرقام الباهتة"
+    ]
+  }
+}
